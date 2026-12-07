@@ -50,29 +50,29 @@ Direct modifications to company ERP systems.
 Accessing confidential company databases.
 Publishing proprietary company information.
 Implementing changes to actual warehouse operations.
+
 ### 5. Data Requirements
-
-
 The project will use synthetic data representing:
 
 
 Material records.
-Task information.
-Inventory availability.
-Warehouse material movements.
-Material search activities.
-Operational team activities.
+* Task information.
+* Inventory availability.
+* Warehouse material movements.
+* Material search activities.
+* Operational team activities.
+
 ### 6. Tools & Technologies
 
 
-Microsoft Power BI
-Power Query
-DAX
-Microsoft Excel
-SQL
-SAP ERP and Materials Management Concepts
-### 7. Key Stakeholders
+* Microsoft Power BI
+* Power Query
+* DAX
+* Microsoft Excel
+* SQL
+* SAP ERP and Materials Management Concepts
 
+### 7. Key Stakeholders
 
 Supply Chain Management
 Material Planning
@@ -80,12 +80,9 @@ Warehouse Operations
 Logistics Operations
 Operations Management
 Business Intelligence Analysts
+
 ### 8. Success Criteria
-
-
 Project success will be evaluated based on:
-
-
 Successful development of a structured analytical dataset.
 Accurate calculation of relevant operational KPIs.
 Identification of material flow inefficiencies.
